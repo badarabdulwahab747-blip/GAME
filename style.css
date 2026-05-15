@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Noto Nastaliq Urdu", Arial;
+    background: radial-gradient(circle at top, #0a1a3a, #020617);
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* MAIN TITLE */
+h1{
+    text-align:center;
+    padding:25px;
+    font-size:40px;
+    color:#38bdf8;
+    text-shadow:0 0 20px rgba(56,189,248,0.8);
+}
+
+/* PART TITLE */
+h2,H3{
+    color:#38bdf8;
+}
+
+/* TABLE GRID */
+table{
+    width:90%;
+    margin:25px auto;
+    border-spacing:15px;
+}
+
+/* CARD STYLE */
+td{
+    background: rgba(56,189,248,0.08);
+    border:1px solid rgba(56,189,248,0.3);
+    padding:25px;
+    text-align:center;
+    border-radius:16px;
+    transition:0.3s;
+    backdrop-filter: blur(12px);
+    box-shadow:0 0 15px rgba(56,189,248,0.15);
+}
+
+/* LINKS */
+a{
+    text-decoration:none;
+    color:#e0f2fe;
+    font-size:22px;
+    display:block;
+}
+
+/* HOVER EFFECT */
+td:hover{
+    transform:translateY(-10px) scale(1.05);
+    background: linear-gradient(135deg,#38bdf8,#1d4ed8);
+    box-shadow:0 15px 35px rgba(56,189,248,0.5);
+}
+
+td:hover a{
+    color:black;
+    font-weight:bold;
+}
+
+/* CHAPTER BOX */
+h2[id]{
+    width:90%;
+    margin:50px auto 10px auto;
+    padding:15px;
+    border-right:6px solid #38bdf8;
+    background: rgba(56,189,248,0.08);
+    border-radius:10px;
+    backdrop-filter: blur(10px);
+}
+
+/* STORY TEXT */
+p{
+    width:90%;
+    margin:auto;
+    padding:15px;
+    font-size:19px;
+    line-height:2.2;
+    color:#cbd5e1;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    background:#020617;
+    color:#94a3b8;
+    border-top:1px solid #1e3a8a;
+}
+h6{
+    font-size: 80px;
+    text-decoration: none;
+    color: black;
+
+}
+#nav{
+  list-style:none;
+  display:flex;
+  justify-content:space-between; /* left + right */
+  align-items:center;
+  padding:10px 20px;
+  margin:20px 0;
+}
+
+/* COMMON BUTTON STYLE */
+#nav li a{
+  display:inline-block;
+  padding:12px 20px;
+  text-decoration:none;
+  font-size:20px;
+  font-weight:bold;
+  border-radius:12px;
+  background:linear-gradient(135deg,#0a1a3a,#1d4ed8);
+  color:white;
+  box-shadow:0 5px 15px rgba(56,189,248,0.3);
+  transition:0.3s;
+}
+
+/* LEFT BUTTON */
+#nav .left a{
+  float:left;
+}
+
+/* RIGHT BUTTON */
+#nav .right a{
+  float:right;
+}
+
+/* HOVER EFFECT */
+#nav li a:hover{
+  transform:scale(1.08);
+  background:linear-gradient(135deg,#38bdf8,#1d4ed8);
+  color:black;
+}
+
+/* ACTIVE CLICK */
+#nav li a:active{
+  transform:scale(0.95);
+}
+H1,H2,H3{
+    text-align: center;
+}
